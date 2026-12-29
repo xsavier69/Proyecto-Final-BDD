@@ -1,5 +1,16 @@
 # Mass Gym
 
+Trabajo final de Base de Datos I: base de datos en PostgreSQL y aplicación en Python (PyQt6) para un gimnasio.
+
+| Indicador | Evidencia |
+|---|---|
+| PI 2.1 Modelo ER | [Modelo conceptual](docs/modelo_er.png) y secciones 2 y 3 del [informe](docs/Informe_Mass_Gym.pdf) |
+| PI 2.2 Implementación SQL | [Tablas](sql/1_tablas.sql), [datos](sql/2_datos.sql), [consultas](sql/3_consultas.sql) y la aplicación |
+| PI 2.3 Pruebas | [pruebas.py](pruebas.py) y sus [resultados](docs/resultados_pruebas.md) |
+| PI 2.4 Documentación | [Informe](docs/Informe_Mass_Gym.pdf) y [modelo lógico](docs/modelo_logico.png) |
+
+Los archivos `.drawio` de `docs/` son los diagramas editables.
+
 ## Primera vez
 1. Instalar PostgreSQL (puerto 5432) y las librerías: `pip install -r requirements.txt`
 2. En pgAdmin: clic derecho en Databases > Create > Database, con el nombre `mass_gym`.
@@ -9,6 +20,9 @@ La app entra con el usuario `app`, que crea `1_tablas.sql`. Para usar otro, defi
 
 ## Abrir
 `python main.py` (cédula de prueba: `0100000001`)
+
+## Pruebas
+`python pruebas.py` compara lo esperado con lo obtenido y al final deshace los cambios.
 
 ## Respaldo (desde la carpeta bin de PostgreSQL)
 - Crear: `pg_dump -U postgres -W -F c -b -v -f mass_gym.backup mass_gym`
